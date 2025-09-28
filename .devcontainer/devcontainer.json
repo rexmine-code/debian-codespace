@@ -1,0 +1,7 @@
+{
+  "name": "Debian Codespace",
+  "image": "debian:bookworm",
+  "settings": {},
+  "extensions": [],
+  "postCreateCommand": "apt-get update && apt-get install -y build-essential git curl"
+}
